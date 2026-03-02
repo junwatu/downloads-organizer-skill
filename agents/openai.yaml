@@ -1,0 +1,3 @@
+display_name: "Downloads Organizer"
+short_description: "Organize a directory into contextual folders without merging."
+default_prompt: "Organize the current directory into contextual folders by type and move folders according to rules without merging."
